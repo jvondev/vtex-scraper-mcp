@@ -1,6 +1,6 @@
 # vtex-scraper-mcp
 
-MCP server for extracting VTEX retail catalogs, multi-seller offers, and SKU availability via Apify.
+MCP server for VTEX retail catalogs, multi-seller offers, and SKU availability via Apify.
 
 - Actor page & pricing: [jvon/vtex-scraper](https://apify.com/jvon/vtex-scraper)
 - Transport: Apify Standby HTTP with async run fallback

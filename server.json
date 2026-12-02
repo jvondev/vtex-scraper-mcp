@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jvondev/vtex-scraper-mcp",
+  "title": "VTEX Enterprise Scraper: Catalogs, SKUs & Multi-Seller Pricing",
+  "description": "MCP server for VTEX retail catalogs, multi-seller offers, and SKU availability via Apify.",
+  "repository": {
+    "url": "https://github.com/jvondev/vtex-scraper-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "vtex-scraper-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token from Console -> Settings -> Integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jvon--vtex-scraper.apify.actor/mcp"
+    }
+  ]
+}

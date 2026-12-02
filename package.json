@@ -1,7 +1,8 @@
 {
   "name": "vtex-scraper-mcp",
   "version": "1.0.0",
-  "description": "MCP server for extracting VTEX retail catalogs, multi-seller offers, and SKU availability via Apify.",
+  "mcpName": "io.github.jvondev/vtex-scraper-mcp",
+  "description": "MCP server for VTEX retail catalogs, multi-seller offers, and SKU availability via Apify.",
   "type": "module",
   "main": "cli.js",
   "bin": {
