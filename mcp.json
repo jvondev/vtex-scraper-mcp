@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "vtex-scraper-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "vtex-scraper-mcp"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}
